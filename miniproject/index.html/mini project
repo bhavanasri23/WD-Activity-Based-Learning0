@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bhavana Sri - Personal Portfolio</title>
+<style>
+* { margin:0; padding:0; box-sizing:border-box; font-family:'Segoe UI',sans-serif; }
+body { background:#f8f9ff; color:#333; }
+header { background:linear-gradient(135deg,#5b4bdb,#8e44ad); color:white; padding:55px 20px; text-align:center; }
+header h1 { font-size:40px; }
+header p { margin-top:10px; font-size:18px; opacity:0.95; }
+header button { margin-top:18px; background:white; color:#5b4bdb; border:none; padding:12px 22px; border-radius:25px; font-weight:bold; cursor:pointer; }
+nav { background:white; padding:13px; text-align:center; box-shadow:0 2px 10px rgba(0,0,0,0.08); position:sticky; top:0; z-index:10; }
+nav a { margin:0 14px; text-decoration:none; color:#5b4bdb; font-weight:bold; }
+section { max-width:850px; margin:28px auto; background:white; padding:26px; border-radius:16px; box-shadow:0 5px 20px rgba(0,0,0,0.06); }
+h2 { color:#5b4bdb; margin-bottom:14px; border-bottom:2px solid #eee; padding-bottom:8px; }
+.skill { background:#efeaff; display:inline-block; padding:9px 15px; border-radius:20px; margin:5px; font-weight:bold; }
+.bar { background:#eee; border-radius:10px; margin:8px 0 14px; overflow:hidden; }
+.fill { background:#5b4bdb; color:white; padding:6px 10px; font-size:13px; font-weight:bold; }
+.project { background:#f7f7ff; padding:16px; border-radius:12px; margin-bottom:13px; }
+.project h3 { margin-bottom:5px; color:#333; }
+.project p { color:#666; font-size:14px; }
+.project button { margin-top:8px; background:#5b4bdb; color:white; border:none; padding:8px 14px; border-radius:20px; cursor:pointer; font-weight:bold; }
+input, textarea { width:100%; padding:12px; margin-bottom:11px; border:2px solid #ddd; border-radius:10px; outline:none; }
+.send { background:#5b4bdb; color:white; border:none; padding:13px; border-radius:10px; cursor:pointer; font-weight:bold; width:100%; font-size:16px; }
+footer { text-align:center; padding:22px; color:#888; }
+</style>
+</head>
+<body>
+<header>
+<h1>Hi, I'm Bhavana Sri</h1>
+<p>Web Development Student | Vijayawada, Andhra Pradesh</p>
+<p>WD - Activity Based Learning | Mini Project</p>
+<button onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Contact Me</button>
+</header>
+<nav>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</nav>
+<section id="about">
+<h2>About Me</h2>
+<p>Hello! I am <b>Bhavana Sri</b>, a student learning Web Development. I love creating beautiful and useful websites using HTML, CSS and JavaScript. My goal is to become a good Web Developer and build websites that help people.</p>
+<br>
+<p><b>Location:</b> Vijayawada, Andhra Pradesh<br>
+<b>Course:</b> Web Development<br>
+<b>Interest:</b> Web Design, UI Design, Coding</p>
+</section>
+<section id="skills">
+<h2>My Skills</h2>
+<span class="skill">HTML</span>
+<span class="skill">CSS</span>
+<span class="skill">JavaScript</span>
+<span class="skill">GitHub</span>
+<span class="skill">Web Design</span>
+<p style="margin-top:18px; font-weight:bold;">HTML - 90%</p>
+<div class="bar"><div class="fill" style="width:90%;">90%</div></div>
+<p style="font-weight:bold;">CSS - 85%</p>
+<div class="bar"><div class="fill" style="width:85%;">85%</div></div>
+<p style="font-weight:bold;">JavaScript - 70%</p>
+<div class="bar"><div class="fill" style="width:70%;">70%</div></div>
+</section>
+<section id="projects">
+<h2>My Projects</h2>
+<div class="project">
+<h3>1. Personal Portfolio Website</h3>
+<p>My own portfolio website made with HTML, CSS and JavaScript. This is my Mini Project.</p>
+<button onclick="alert('You are already seeing this project!')">View Project</button>
+</div>
+<div class="project">
+<h3>2. College Event Page</h3>
+<p>A webpage to show college events and online registration.</p>
+<button onclick="alert('College Event Project - Coming Soon!')">View Project</button>
+</div>
+<div class="project">
+<h3>3. Study Planner App</h3>
+<p>A simple app to manage daily study tasks and track progress.</p>
+<button onclick="alert('Study Planner - Coming Soon!')">View Project</button>
+</div>
+</section>
+<section id="contact">
+<h2>Contact Me</h2>
+<input type="text" id="name" placeholder="Your Name">
+<input type="email" id="email" placeholder="Your Email">
+<textarea rows="3" id="msg" placeholder="Your Message"></textarea>
+<button class="send" onclick="sendMsg()">Send Message</button>
+<p id="thanks" style="text-align:center; margin-top:12px; color:green; font-weight:bold;"></p>
+</section>
+<footer>Copyright 2026 Bhavana Sri | Made for WD Mini Project</footer>
+<script>
+function sendMsg(){
+let n = document.getElementById("name").value.trim();
+if(n === ""){ alert("Please enter your name!"); return; }
+document.getElementById("thanks").innerText = "Thank you " + n + "! Your message is received. I will reply soon!";
+document.getElementById("name").value = "";
+document.getElementById("email").value = "";
+document.getElementById("msg").value = "";
+}
+</script>
+</body>
+</html>
